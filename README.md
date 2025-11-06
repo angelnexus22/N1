@@ -26,28 +26,35 @@ Esta investigación está organizada en documentos modulares para facilitar su l
    - Tecnologías a utilizar
    - Inversión estimada por solución
 
+3. **[Estudio Cuantitativo de Hoteles](./docs/09-estudio-cuantitativo-hoteles.md)**
+   - Metodologías de recolección de datos
+   - Web scraping y APIs (Google Places, Booking, TripAdvisor)
+   - Código completo de análisis cuantitativo
+   - Visualizaciones y dashboards
+   - Plan de ejecución de 5 semanas
+
 ### 💻 Arquitectura y Desarrollo
-3. **[Arquitectura Técnica](./docs/03-arquitectura-tecnica.md)**
+4. **[Arquitectura Técnica](./docs/03-arquitectura-tecnica.md)**
    - Stack tecnológico completo
    - Diagrama de capas
    - Flujos de datos
    - Integraciones externas
    - Infraestructura cloud
 
-4. **[Programas y Código](./docs/04-codigo-programas.md)**
+5. **[Programas y Código](./docs/04-codigo-programas.md)**
    - SanCris AI Assistant (chatbot con Claude)
    - Sistema de Reservaciones MCP
    - Bot de WhatsApp Business
    - Código funcional Python/Node.js
 
 ### 🎯 Implementación
-5. **[Casos de Uso Específicos](./docs/05-casos-uso.md)**
+6. **[Casos de Uso Específicos](./docs/05-casos-uso.md)**
    - 6 casos de uso detallados
    - Flujos completos usuario-sistema
    - Tiempos de respuesta
    - Ejemplos de conversaciones
 
-6. **[Plan de Implementación](./docs/06-plan-implementacion.md)**
+7. **[Plan de Implementación](./docs/06-plan-implementacion.md)**
    - 4 fases (8 meses)
    - Entregables por fase
    - Equipo necesario
@@ -55,14 +62,14 @@ Esta investigación está organizada en documentos modulares para facilitar su l
    - Cronograma detallado
 
 ### 💰 Negocio
-7. **[Modelo de Negocio y Financiero](./docs/07-modelo-negocio.md)**
+8. **[Modelo de Negocio y Financiero](./docs/07-modelo-negocio.md)**
    - 5 fuentes de ingreso
    - Proyección financiera 3 años
    - ROI 320%
    - Análisis de riesgos
    - Estrategia de monetización
 
-8. **[Próximos Pasos](./docs/08-proximos-pasos.md)**
+9. **[Próximos Pasos](./docs/08-proximos-pasos.md)**
    - Recomendaciones inmediatas
    - Plan de 30 días
    - Validación con usuarios
